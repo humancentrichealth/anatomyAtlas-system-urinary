@@ -1,0 +1,8 @@
+{
+  "system": "urinary",
+  "title": "Urinary System (Bilateral Kidneys, Nephrons, Calyces, Ureters, Urinary Bladder, Urethra)",
+  "memberRepos": [
+    "anatomyAtlas-uro-kidney",
+    "anatomyAtlas-uro-lower"
+  ]
+}
